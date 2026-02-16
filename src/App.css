@@ -1,0 +1,23 @@
+:root {
+  --bg-page: #f4f4f4;
+  --bg-card: #ffffff;
+  --text-main: #333;
+  --accent: #2563eb;
+}
+
+[data-theme='dark'] {
+  --bg-page: #121212;
+  --bg-card: #1e1e1e;
+  --text-main: #f5f5f5;
+  --accent: #60a5fa;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  transition: all 0.3s ease;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
